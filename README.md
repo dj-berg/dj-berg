@@ -46,34 +46,45 @@ Responsive portfolio website designed and developed for a client based on indivi
 
 ## 🖥️ Information Technology Projects
 
-I'm currently developing and documenting hands-on IT environments focused on cloud infrastructure, help desk operations, networking, and Windows administration.
+Hands-on IT projects focused on Windows administration, help desk operations, cloud infrastructure, networking, and troubleshooting.
+
 ### 🏢 [Windows Active Directory & IT Administration Lab](https://github.com/dj-berg/windows-active-directory-and-it-administration-lab)
 
-Windows enterprise environment focused on identity management and common network services, including Active Directory, DNS, user and group administration, network file shares, permissions, and Windows system administration.
+Windows business environment built in Microsoft Azure using Windows Server 2022 and a domain-joined Windows 11 workstation. Configured Active Directory, DNS, Group Policy, user accounts, security groups, network file shares, access controls, and common IT support workflows.
 
-**Focus Areas:** Active Directory • Windows Server • DNS • Users & Groups • File Shares • Permissions • System Administration
+**Technologies:** Microsoft Azure • Windows Server 2022 • Windows 11 • Active Directory • DNS • Group Policy • PowerShell • Remote Desktop
 
 **CourseCareers Labs:** Active Directory • DNS • Network File Shares & Permissions
 
 ---
 
-### ☁️ Azure Cloud Networking & Security Lab — *In Progress*
-
-Hands-on Microsoft Azure environment focused on cloud infrastructure, virtual machines, networking, security controls, connectivity, VPN concepts, and network troubleshooting.
-
-**Focus Areas:** Microsoft Azure • Virtual Machines • Virtual Networks • TCP/IP • Network Security Groups • VPNs • Network Troubleshooting
-
-**CourseCareers Labs:** Azure Fundamentals • Azure Compute & Networking • VPNs
-
----
-
-### 🎫 Enterprise Help Desk & Ticketing System — *In Progress*
+### 🎫 IT Help Desk & Ticketing System — *In Progress*
 
 Hands-on help desk environment using osTicket to practice common IT support workflows, including ticket management, user and agent administration, SLAs, prioritization, escalation, documentation, and issue resolution.
 
-**Focus Areas:** osTicket • Help Desk • Ticket Management • SLAs • User Support • Troubleshooting • Technical Documentation
+**Technologies:** osTicket • Help Desk • Ticket Management • SLAs • User Support • Troubleshooting • Technical Documentation
 
 **CourseCareers Lab:** Ticketing Systems
+
+---
+
+### ☁️ Azure Infrastructure & Networking Lab — *In Progress*
+
+Microsoft Azure environment focused on building and connecting cloud infrastructure while practicing virtual machine deployment, virtual networking, IP addressing, connectivity, and network troubleshooting.
+
+**Technologies:** Microsoft Azure • Virtual Machines • Virtual Networks • TCP/IP • IP Addressing • Network Connectivity • Network Troubleshooting
+
+**CourseCareers Labs:** Azure Fundamentals • Azure Compute & Networking
+
+---
+
+### 🔒 VPN & Network Privacy Lab — *In Progress*
+
+Networking lab focused on understanding VPN connectivity, public IP addressing, network routing behavior, and how VPNs affect traffic and network privacy.
+
+**Technologies:** VPN • TCP/IP • Public IP Addressing • Network Routing • Network Connectivity • Network Privacy
+
+**CourseCareers Lab:** VPNs
 
 ---
 
