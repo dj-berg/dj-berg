@@ -128,5 +128,6 @@ GitHub Actions • OpenFeature • Kafka/MSK • Centrifugo • WebSockets • V
 ---
 
 <p align="center">
+  
   <b>Thanks for visiting my GitHub!</b>
 </p>
