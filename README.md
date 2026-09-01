@@ -47,7 +47,7 @@ Responsive portfolio website designed and developed for a client based on indivi
 ## 🖥️ Information Technology Projects
 
 I'm currently developing and documenting hands-on IT environments focused on cloud infrastructure, help desk operations, networking, and Windows administration.
-### 🏢 Windows Active Directory & IT Administration Lab
+### 🏢 [Windows Active Directory & IT Administration Lab](https://github.com/dj-berg/windows-active-directory-and-it-administration-lab)
 
 Windows enterprise environment focused on identity management and common network services, including Active Directory, DNS, user and group administration, network file shares, permissions, and Windows system administration.
 
