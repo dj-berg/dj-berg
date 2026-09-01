@@ -47,6 +47,15 @@ Responsive portfolio website designed and developed for a client based on indivi
 ## 🖥️ Information Technology Projects
 
 I'm currently developing and documenting hands-on IT environments focused on cloud infrastructure, help desk operations, networking, and Windows administration.
+### 🏢 Windows Active Directory & IT Administration Lab
+
+Windows enterprise environment focused on identity management and common network services, including Active Directory, DNS, user and group administration, network file shares, permissions, and Windows system administration.
+
+**Focus Areas:** Active Directory • Windows Server • DNS • Users & Groups • File Shares • Permissions • System Administration
+
+**CourseCareers Labs:** Active Directory • DNS • Network File Shares & Permissions
+
+---
 
 ### ☁️ Azure Cloud Networking & Security Lab — *In Progress*
 
@@ -65,16 +74,6 @@ Hands-on help desk environment using osTicket to practice common IT support work
 **Focus Areas:** osTicket • Help Desk • Ticket Management • SLAs • User Support • Troubleshooting • Technical Documentation
 
 **CourseCareers Lab:** Ticketing Systems
-
----
-
-### 🏢 Active Directory & Windows Network Services Lab — *In Progress*
-
-Windows enterprise environment focused on identity management and common network services, including Active Directory, DNS, user and group administration, network file shares, permissions, and Windows system administration.
-
-**Focus Areas:** Active Directory • Windows Server • DNS • Users & Groups • File Shares • Permissions • System Administration
-
-**CourseCareers Labs:** Active Directory • DNS • Network File Shares & Permissions
 
 ---
 
