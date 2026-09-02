@@ -10,7 +10,7 @@ I'm a Computer Science student building hands-on experience across software engi
 
 ---
 
-## 🚀 Featured Projects
+## 💻 Software Engineering Projects
 
 ### 🚩 [Real-Time Cloud Feature Flag Platform](https://github.com/dj-berg/real-time-cloud-feature-flag-platform)
 
@@ -54,8 +54,6 @@ Windows business environment built in Microsoft Azure using Windows Server 2022 
 
 **Technologies:** Microsoft Azure • Windows Server 2022 • Windows 11 • Active Directory • DNS • Group Policy • PowerShell • Remote Desktop
 
-**CourseCareers Labs:** Active Directory • DNS • Network File Shares & Permissions
-
 ---
 
 ### 🎫 IT Help Desk & Ticketing System — *In Progress*
@@ -63,8 +61,6 @@ Windows business environment built in Microsoft Azure using Windows Server 2022 
 Hands-on help desk environment using osTicket to practice common IT support workflows, including ticket management, user and agent administration, SLAs, prioritization, escalation, documentation, and issue resolution.
 
 **Technologies:** osTicket • Help Desk • Ticket Management • SLAs • User Support • Troubleshooting • Technical Documentation
-
-**CourseCareers Lab:** Ticketing Systems
 
 ---
 
@@ -74,8 +70,6 @@ Microsoft Azure environment focused on building and connecting cloud infrastruct
 
 **Technologies:** Microsoft Azure • Virtual Machines • Virtual Networks • TCP/IP • IP Addressing • Network Connectivity • Network Troubleshooting
 
-**CourseCareers Labs:** Azure Crash Course • Azure Compute & Networking
-
 ---
 
 ### 🔒 [VPN & Network Privacy Lab](https://github.com/dj-berg/vpn-and-network-privacy-lab)
@@ -83,8 +77,6 @@ Microsoft Azure environment focused on building and connecting cloud infrastruct
 Networking lab using a Windows 11 virtual machine in Microsoft Azure and Proton VPN to explore how VPN connections affect public IP addresses, network location, and internet traffic.
 
 **Technologies:** Microsoft Azure • Windows 11 • Virtual Machines • Remote Desktop • Proton VPN • TCP/IP • Public IP Addressing • IP Geolocation
-
-**CourseCareers Lab:** Virtual Private Networks (VPNs)
 
 ---
 
