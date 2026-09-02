@@ -74,17 +74,17 @@ Microsoft Azure environment focused on building and connecting cloud infrastruct
 
 **Technologies:** Microsoft Azure • Virtual Machines • Virtual Networks • TCP/IP • IP Addressing • Network Connectivity • Network Troubleshooting
 
-**CourseCareers Labs:** Azure Fundamentals • Azure Compute & Networking
+**CourseCareers Labs:** Azure Crash Course • Azure Compute & Networking
 
 ---
 
-### 🔒 VPN & Network Privacy Lab — *In Progress*
+### 🔒 [VPN & Network Privacy Lab](https://github.com/dj-berg/vpn-and-network-privacy-lab)
 
-Networking lab focused on understanding VPN connectivity, public IP addressing, network routing behavior, and how VPNs affect traffic and network privacy.
+Networking lab using a Windows 11 virtual machine in Microsoft Azure and Proton VPN to explore how VPN connections affect public IP addresses, network location, and internet traffic.
 
-**Technologies:** VPN • TCP/IP • Public IP Addressing • Network Routing • Network Connectivity • Network Privacy
+**Technologies:** Microsoft Azure • Windows 11 • Virtual Machines • Remote Desktop • Proton VPN • TCP/IP • Public IP Addressing • IP Geolocation
 
-**CourseCareers Lab:** VPNs
+**CourseCareers Lab:** Virtual Private Networks (VPNs)
 
 ---
 
