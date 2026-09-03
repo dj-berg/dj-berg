@@ -56,6 +56,14 @@ Windows domain environment built in Microsoft Azure to practice Active Directory
 
 ---
 
+### ☁️ [Azure Infrastructure & Networking Lab](https://github.com/dj-berg/azure-infrastructure-and-networking-lab)
+
+Cloud infrastructure and networking environment using Windows and Linux virtual machines to practice Azure networking, network security, remote administration, and protocol analysis.
+
+**Technologies:** Microsoft Azure • Windows 11 • Ubuntu Linux • Virtual Machines • Virtual Networks • Network Security Groups • Azure Blob Storage • Wireshark • PowerShell • SSH • DNS • DHCP • ICMP • RDP
+
+---
+
 ### 🔒 [VPN & Network Privacy Lab](https://github.com/dj-berg/vpn-and-network-privacy-lab)
 
 Networking lab using an Azure Windows 11 virtual machine and Proton VPN to explore public IP addressing, network location, and VPN traffic routing.
@@ -72,14 +80,6 @@ Help Desk environment using osTicket to practice ticket management, user support
 
 ---
 
-### ☁️ Azure Infrastructure & Networking Lab — *In Progress*
-
-Microsoft Azure environment for practicing virtual machine deployment, virtual networking, IP addressing, connectivity, and network troubleshooting.
-
-**Technologies:** Microsoft Azure • Virtual Machines • Virtual Networks • TCP/IP • IP Addressing • Network Connectivity • Network Troubleshooting
-
----
-
 ## 🛠️ Technical Skills
 
 **💻 Software Development**  
@@ -89,10 +89,10 @@ Java • Python • JavaScript • TypeScript • React • HTML/CSS • SQL •
 Windows • Active Directory • Microsoft 365 • TCP/IP • DNS • DHCP • PowerShell • Hardware & Software Troubleshooting
 
 **☁️ Cloud & Infrastructure**  
-AWS • Microsoft Azure • AWS Lambda • DynamoDB • ECS/Fargate • Virtual Machines • VMware • OpenTofu
+AWS • Microsoft Azure • AWS Lambda • DynamoDB • ECS/Fargate • Virtual Machines • Virtual Networks • Azure Blob Storage • VMware • OpenTofu
 
 **🔐 Cybersecurity & Networking**  
-Linux • Network Security • IAM • Wireshark • Nmap • Authentication • Vulnerability Assessment • Network Troubleshooting
+Linux • Network Security • Network Security Groups • IAM • Wireshark • Nmap • SSH • Authentication • Vulnerability Assessment • Network Troubleshooting
 
 **⚙️ Tools & Technologies**  
 GitHub Actions • OpenFeature • Kafka/MSK • Centrifugo • WebSockets • Visual Studio Code
