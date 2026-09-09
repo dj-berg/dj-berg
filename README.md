@@ -46,7 +46,15 @@ Responsive portfolio website designed and developed for a client around her cont
 
 ## 🖥️ Information Technology Projects
 
-Hands-on IT projects focused on Windows administration, Help Desk support, cloud infrastructure, networking, and troubleshooting.
+Hands-on IT projects focused on Help Desk support, Windows administration, cloud infrastructure, networking, and troubleshooting.
+
+### 🎫 [IT Help Desk & Ticketing System Lab](https://github.com/dj-berg/it-help-desk-and-ticketing-system-lab)
+
+Help Desk environment built with osTicket in Microsoft Azure to practice ticket triage, prioritization, SLAs, escalation, troubleshooting, documentation, and end-user support through simulated support scenarios.
+
+**Technologies:** osTicket • Microsoft Azure • Windows 11 • IIS • PHP • MySQL • HeidiSQL • Remote Desktop • Ticket Management • SLAs • Troubleshooting • Technical Documentation
+
+---
 
 ### 🏢 [Windows Active Directory & IT Administration Lab](https://github.com/dj-berg/windows-active-directory-and-it-administration-lab)
 
@@ -69,14 +77,6 @@ Cloud infrastructure and networking environment using Windows and Linux virtual 
 Networking lab using an Azure Windows 11 virtual machine and Proton VPN to explore public IP addressing, network location, and VPN traffic routing.
 
 **Technologies:** Microsoft Azure • Windows 11 • Virtual Machines • Remote Desktop • Proton VPN • TCP/IP • Public IP Addressing • IP Geolocation
-
----
-
-### 🎫 [IT Help Desk & Ticketing System Lab](https://github.com/dj-berg/it-help-desk-and-ticketing-system-lab)
-
-Help Desk environment built with osTicket in Microsoft Azure to practice ticket triage, prioritization, SLAs, escalation, troubleshooting, documentation, and end-user support through simulated support scenarios.
-
-**Technologies:** osTicket • Microsoft Azure • Windows 11 • IIS • PHP • MySQL • HeidiSQL • Remote Desktop • Ticket Management • SLAs • Troubleshooting • Technical Documentation
 
 ---
 
