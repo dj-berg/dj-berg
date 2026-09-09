@@ -72,11 +72,11 @@ Networking lab using an Azure Windows 11 virtual machine and Proton VPN to explo
 
 ---
 
-### 🎫 IT Help Desk & Ticketing System — *In Progress*
+### 🎫 [IT Help Desk & Ticketing System Lab](https://github.com/dj-berg/it-help-desk-and-ticketing-system-lab)
 
-Help Desk environment using osTicket to practice ticket management, user support, prioritization, escalation, documentation, and troubleshooting.
+Help Desk environment built with osTicket in Microsoft Azure to practice ticket triage, prioritization, SLAs, escalation, troubleshooting, documentation, and end-user support through simulated support scenarios.
 
-**Technologies:** osTicket • Help Desk • Ticket Management • SLAs • User Support • Troubleshooting • Technical Documentation
+**Technologies:** osTicket • Microsoft Azure • Windows 11 • IIS • PHP • MySQL • HeidiSQL • Remote Desktop • Ticket Management • SLAs • Troubleshooting • Technical Documentation
 
 ---
 
