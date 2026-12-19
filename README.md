@@ -30,7 +30,7 @@ Team-built web app that answers video game sales questions in plain English, usi
 
 ### 🚗 [Autonomous Vehicle Navigation System](https://github.com/dj-berg/autonomous-vehicle-navigation-system)
 
-Autonomous vehicle built and programmed to navigate a physical course using sensors and transport a model wheelchair passenger between designated locations.
+Team-built autonomous vehicle programmed to navigate a physical course using sensors and transport a model wheelchair passenger between designated locations.
 
 **Technologies:** MATLAB • LEGO MINDSTORMS EV3 • Sensors • Motor Control • Autonomous Navigation
 
