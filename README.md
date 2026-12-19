@@ -20,6 +20,14 @@ Cloud-based feature flag platform for controlling application features in real t
 
 ---
 
+### 🎮 [Video Game Sales Intelligence Application](https://github.com/dj-berg/video-game-sales-intelligence-application)
+
+Team-built web app that answers video game sales questions in plain English, using a Google Gemini AI agent that writes and runs SQL against a PostgreSQL database.
+
+**Technologies:** Python • Flask • React • PostgreSQL • Google Gemini API • LLM Agents • Function Calling
+
+---
+
 ### 🚗 [Autonomous Vehicle Navigation System](https://github.com/dj-berg/autonomous-vehicle-navigation-system)
 
 Autonomous vehicle built and programmed to navigate a physical course using sensors and transport a model wheelchair passenger between designated locations.
@@ -83,7 +91,7 @@ Networking lab using an Azure Windows 11 virtual machine and Proton VPN to explo
 ## 🛠️ Technical Skills
 
 **💻 Software Development**  
-Java • Python • JavaScript • TypeScript • React • HTML/CSS • SQL • REST APIs • Git/GitHub
+Java • Python • JavaScript • TypeScript • React • Flask • HTML/CSS • SQL • PostgreSQL • REST APIs • Git/GitHub
 
 **🖥️ Information Technology**  
 Windows • Active Directory • Microsoft 365 • TCP/IP • DNS • DHCP • PowerShell • Hardware & Software Troubleshooting
@@ -95,7 +103,7 @@ AWS • Microsoft Azure • AWS Lambda • DynamoDB • ECS/Fargate • Virtual 
 Linux • Network Security • Network Security Groups • IAM • Wireshark • Nmap • SSH • Authentication • Vulnerability Assessment • Network Troubleshooting
 
 **⚙️ Tools & Technologies**  
-GitHub Actions • OpenFeature • Kafka/MSK • Centrifugo • WebSockets • Visual Studio Code
+GitHub Actions • Google Gemini API • OpenFeature • Kafka/MSK • Centrifugo • WebSockets • Visual Studio Code
 
 ---
 
