@@ -91,29 +91,19 @@ Networking lab using an Azure Windows 11 virtual machine and Proton VPN to explo
 ## 🛠️ Technical Skills
 
 **💻 Software Development**  
-Java • Python • JavaScript • TypeScript • React • Flask • HTML/CSS • SQL • PostgreSQL • REST APIs • Git/GitHub
+Java • Python • JavaScript • TypeScript • React • Next.js • Node.js • Flask • HTML/CSS • SQL • PostgreSQL • MySQL • REST APIs • MATLAB • Git/GitHub
 
 **🖥️ Information Technology**  
-Windows • Active Directory • Microsoft 365 • TCP/IP • DNS • DHCP • PowerShell • Hardware & Software Troubleshooting
+Windows • Windows Server • Active Directory • Group Policy • Microsoft 365 • osTicket • Help Desk Ticketing • Remote Desktop • TCP/IP • DNS • DHCP • PowerShell • Hardware & Software Troubleshooting
 
 **☁️ Cloud & Infrastructure**  
 AWS • Microsoft Azure • AWS Lambda • DynamoDB • ECS/Fargate • Virtual Machines • Virtual Networks • Azure Blob Storage • VMware • OpenTofu
 
 **🔐 Cybersecurity & Networking**  
-Linux • Network Security • Network Security Groups • IAM • Wireshark • Nmap • SSH • Authentication • Vulnerability Assessment • Network Troubleshooting
+Linux • Network Security • VPN • Network Security Groups • IAM • Wireshark • Nmap • SSH • Authentication • Vulnerability Assessment • Network Troubleshooting
 
 **⚙️ Tools & Technologies**  
-GitHub Actions • Google Gemini API • OpenFeature • Kafka/MSK • Centrifugo • WebSockets • Visual Studio Code
-
----
-
-## 📚 Currently Developing
-
-- CompTIA A+
-- Hands-on IT support and troubleshooting
-- Windows administration and Active Directory
-- Networking and cloud infrastructure
-- Cybersecurity fundamentals
+GitHub Actions • GitHub Pages • Google Gemini API • OpenFeature • Kafka/MSK • Centrifugo • WebSockets • Visual Studio Code
 
 ---
 
